@@ -1,3 +1,9 @@
+## [4.0.9](https://github.com/todoist/twist-cli/compare/v4.0.8...v4.0.9) (2026-12-04)
+
+### Bug Fixes
+
+- **deps:** update dependency @todoist/cli-core to v2.1.0 ([#385](https://github.com/todoist/twist-cli/issues/385)) ([7320baf](https://github.com/todoist/twist-cli/commit/7320bafdfb2412df882f042726ebdf4b1e5133d1))
+
 ## [4.0.8](https://github.com/todoist/twist-cli/compare/v4.0.7...v4.0.8) (2026-11-30)
 
 ### Bug Fixes
