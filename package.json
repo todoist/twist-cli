@@ -1,6 +1,6 @@
 {
     "name": "@todoist/twist-cli",
-    "version": "4.0.10",
+    "version": "4.0.11",
     "description": "TypeScript CLI for Twist",
     "type": "module",
     "main": "dist/index.js",
